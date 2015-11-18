@@ -1,0 +1,5 @@
+::
+    
+    from openalea.groalea.client import connexion, simulation
+    xlcode = open('my_axiom_file').read()
+    xeg_graph = """ <graph />"""
