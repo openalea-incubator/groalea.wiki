@@ -16,3 +16,7 @@ Problems:
   A metamer may hae a stem a petiol and a leaf
 How to represent it in xeg?
 * Define a generic algorithm to convert absolute geometry to turtle commands
+
+## Document XEG file format
+
+## xeg 2 MTG conversion
