@@ -1,6 +1,6 @@
 # RoadMap
 
-## Convert MTG to xeg
+## Convert MTG to xeg ([issues](https://github.com/pradal/groalea/issues/19))
 * create a branch mtg2xeg
 * make a test using a MappleT MTG and a PlantGL Scene Graph
 * Algorithm:
